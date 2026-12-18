@@ -7,44 +7,39 @@
       "proportional": false,
       "candidatos": [
         {
-          "nome": "Clécio",
+          "nome": "CLÉCIO LUÍS VILHENA VIEIRA",
           "partido": "—",
           "votos": 165900,
           "num": "44",
-          "sq": "30002536311",
-          "foto": "fotos/30002536311.jpg"
+          "sq": "30002536311"
         },
         {
-          "nome": "Dr. Furlan",
+          "nome": "ANTONIO PAULO DE OLIVEIRA FURLAN",
           "partido": "—",
           "votos": 281595,
           "num": "55",
-          "sq": "30002530014",
-          "foto": "fotos/30002530014.jpg"
+          "sq": "30002530014"
         },
         {
-          "nome": "Jairo Palheta",
+          "nome": "JAIRO PALHETA DA SILVA MARQUES",
           "partido": "—",
           "votos": 315,
           "num": "29",
-          "sq": "30002551388",
-          "foto": "fotos/30002551388.jpg"
+          "sq": "30002551388"
         },
         {
-          "nome": "Delegado Marcos",
+          "nome": "MARCOS JOSE REATEGUI DE SOUZA",
           "partido": "—",
           "votos": 376,
           "num": "27",
-          "sq": "30002552017",
-          "foto": "fotos/30002552017.jpg"
+          "sq": "30002552017"
         },
         {
-          "nome": "Carlos Cley",
+          "nome": "CARLOS CLEY RAMOS PAIVA",
           "partido": "—",
           "votos": 561,
           "num": "16",
-          "sq": "30002536313",
-          "foto": "fotos/30002536313.jpg"
+          "sq": "30002536313"
         }
       ]
     },
@@ -55,76 +50,67 @@
       "proportional": false,
       "candidatos": [
         {
-          "nome": "Randolfe",
+          "nome": "RANDOLPH FREDERICH RODRIGUES ALVES",
           "partido": "—",
           "votos": 163857,
           "num": "130",
-          "sq": "30002549909",
-          "foto": "fotos/30002549909.jpg"
+          "sq": "30002549909"
         },
         {
-          "nome": "Alliny Serrão",
+          "nome": "ALLINY SOUSA DA ROCHA SERRAO",
           "partido": "—",
           "votos": 85540,
           "num": "444",
-          "sq": "30002551576",
-          "foto": "fotos/30002551576.jpg"
+          "sq": "30002551576"
         },
         {
-          "nome": "Helio Silva",
+          "nome": "HELIO PALHETA SILVA",
           "partido": "—",
           "votos": 696,
           "num": "290",
-          "sq": "30002553708",
-          "foto": "fotos/30002553708.jpg"
+          "sq": "30002553708"
         },
         {
-          "nome": "Juíza Jô",
+          "nome": "JOENILDA LOBATO SILVA LENZI",
           "partido": "—",
           "votos": 2616,
           "num": "277",
-          "sq": "30002551382",
-          "foto": "fotos/30002551382.jpg"
+          "sq": "30002551382"
         },
         {
-          "nome": "Professor Uzian Pinto",
+          "nome": "UZIAN PINTO MACHADO",
           "partido": "—",
           "votos": 1068,
           "num": "272",
-          "sq": "30002551381",
-          "foto": "fotos/30002551381.jpg"
+          "sq": "30002551381"
         },
         {
-          "nome": "Capi",
+          "nome": "JOAO ALBERTO RODRIGUES CAPIBERIBE",
           "partido": "—",
           "votos": 19380,
           "num": "401",
-          "sq": "30002550229",
-          "foto": "fotos/30002550229.jpg"
+          "sq": "30002550229"
         },
         {
-          "nome": "Lucas Barreto",
+          "nome": "LUIZ CANTUARIA BARRETO",
           "partido": "—",
           "votos": 213948,
           "num": "555",
-          "sq": "30002530069",
-          "foto": "fotos/30002530069.jpg"
+          "sq": "30002530069"
         },
         {
-          "nome": "Rayssa Furlan",
+          "nome": "RAYSSA CADENA FURLAN",
           "partido": "—",
           "votos": 264799,
           "num": "200",
-          "sq": "30002530071",
-          "foto": "fotos/30002530071.jpg"
+          "sq": "30002530071"
         },
         {
-          "nome": "Acácio Favacho",
+          "nome": "ACACIO DA SILVA FAVACHO NETO",
           "partido": "—",
           "votos": 131321,
           "num": "151",
-          "sq": "30002549911",
-          "foto": "fotos/30002549911.jpg"
+          "sq": "30002549911"
         }
       ]
     },
@@ -135,676 +121,592 @@
       "proportional": true,
       "candidatos": [
         {
-          "nome": "Bia da Zilma",
+          "nome": "ANA BEATRIZ CORREA DA COSTA",
           "partido": "—",
           "votos": 6198,
           "num": "2255",
-          "sq": "30002538086",
-          "foto": "fotos/30002538086.jpg"
+          "sq": "30002538086"
         },
         {
-          "nome": "Tenente Coronel Marques",
+          "nome": "RONDINELE MARQUES DOS SANTOS",
           "partido": "—",
           "votos": 6071,
           "num": "2225",
-          "sq": "30002538088",
-          "foto": "fotos/30002538088.jpg"
+          "sq": "30002538088"
         },
         {
-          "nome": "Jorge Souza",
+          "nome": "JORGE ELSON SILVA DE SOUZA",
           "partido": "—",
           "votos": 2631,
           "num": "2212",
-          "sq": "30002538082",
-          "foto": "fotos/30002538082.jpg"
+          "sq": "30002538082"
         },
         {
-          "nome": "Elias Real do Menino Jesus",
+          "nome": "ELIAS REAL DA SILVA",
           "partido": "—",
           "votos": 956,
           "num": "2223",
-          "sq": "30002538089",
-          "foto": "fotos/30002538089.jpg"
+          "sq": "30002538089"
         },
         {
-          "nome": "Caetano Bentes",
+          "nome": "MANOEL CAETANO BENTES MONTEIRO NETO",
           "partido": "—",
           "votos": 13576,
           "num": "2280",
-          "sq": "30002538085",
-          "foto": "fotos/30002538085.jpg"
+          "sq": "30002538085"
         },
         {
-          "nome": "Vinicius Gurgel",
+          "nome": "VINICIUS DE AZEVEDO GURGEL",
           "partido": "—",
           "votos": 19625,
           "num": "2222",
-          "sq": "30002538084",
-          "foto": "fotos/30002538084.jpg"
+          "sq": "30002538084"
         },
         {
-          "nome": "Gesiel Oliveira",
+          "nome": "GESIEL DE SOUZA OLIVEIRA",
           "partido": "—",
           "votos": 4268,
           "num": "2277",
-          "sq": "30002538081",
-          "foto": "fotos/30002538081.jpg"
+          "sq": "30002538081"
         },
         {
-          "nome": "Conselheira Huelma Medeiros",
+          "nome": "HUELMA MEDEIROS NOGUEIRA LIMA",
           "partido": "—",
           "votos": 1472,
           "num": "2211",
-          "sq": "30002538083",
-          "foto": "fotos/30002538083.jpg"
+          "sq": "30002538083"
         },
         {
-          "nome": "Coronel Palmira",
+          "nome": "PALMIRA DAS NEVES BITTENCOURT",
           "partido": "—",
           "votos": 1029,
           "num": "2220",
-          "sq": "30002538087",
-          "foto": "fotos/30002538087.jpg"
+          "sq": "30002538087"
         },
         {
-          "nome": "Elielton Silva",
+          "nome": "ELIELTON MONTEIRO SILVA",
           "partido": "—",
           "votos": 18,
           "num": "2929",
-          "sq": "30002553599",
-          "foto": "fotos/30002553599.jpg"
+          "sq": "30002553599"
         },
         {
-          "nome": "Vasti Barbosa",
+          "nome": "VASTI BARBOSA RODRIGUES",
           "partido": "—",
           "votos": 8,
           "num": "2999",
-          "sq": "30002553598",
-          "foto": "fotos/30002553598.jpg"
+          "sq": "30002553598"
         },
         {
-          "nome": "Aline Gurgel",
+          "nome": "ALINE PARANHOS VARONIL GURGEL",
           "partido": "—",
           "votos": 25501,
           "num": "4410",
-          "sq": "30002536304",
-          "foto": "fotos/30002536304.jpg"
+          "sq": "30002536304"
         },
         {
-          "nome": "Fátima Pelaes",
+          "nome": "FATIMA LUCIA PELAES",
           "partido": "—",
           "votos": 5102,
           "num": "4478",
-          "sq": "30002536302",
-          "foto": "fotos/30002536302.jpg"
+          "sq": "30002536302"
         },
         {
-          "nome": "Marcio Serrão",
+          "nome": "MARCIO CLAY DA COSTA SERRAO",
           "partido": "—",
           "votos": 20796,
           "num": "4444",
-          "sq": "30002536305",
-          "foto": "fotos/30002536305.jpg"
+          "sq": "30002536305"
         },
         {
-          "nome": "Cristiano Furlan",
+          "nome": "CRISTIANO BEVILACQUA FURLAN",
           "partido": "—",
           "votos": 8818,
           "num": "4400",
-          "sq": "30002536309",
-          "foto": "fotos/30002536309.jpg"
+          "sq": "30002536309"
         },
         {
-          "nome": "Felipe Show",
+          "nome": "FELIPE EDSON PINTO",
           "partido": "—",
           "votos": 34587,
           "num": "4480",
-          "sq": "30002536306",
-          "foto": "fotos/30002536306.jpg"
+          "sq": "30002536306"
         },
         {
-          "nome": "Luiz Carlos",
+          "nome": "LUIZ CARLOS GOMES DOS SANTOS JUNIOR",
           "partido": "—",
           "votos": 6316,
           "num": "4456",
-          "sq": "30002536303",
-          "foto": "fotos/30002536303.jpg"
+          "sq": "30002536303"
         },
         {
-          "nome": "Bena Rocha",
+          "nome": "BENEDITA ROCHA BARBOSA COLARES",
           "partido": "—",
           "votos": 10981,
           "num": "1112",
-          "sq": "30002536308",
-          "foto": "fotos/30002536308.jpg"
+          "sq": "30002536308"
         },
         {
-          "nome": "Andre Abdon",
+          "nome": "ANDRE DOS SANTOS ABDON",
           "partido": "—",
           "votos": 10633,
           "num": "1111",
-          "sq": "30002536307",
-          "foto": "fotos/30002536307.jpg"
+          "sq": "30002536307"
         },
         {
-          "nome": "Lucas Abrahao",
+          "nome": "LUCAS ABRAHAO ROSA CEZARIO DE ALMEIDA",
           "partido": "—",
           "votos": 15998,
           "num": "4321",
-          "sq": "30002533103",
-          "foto": "fotos/30002533103.jpg"
+          "sq": "30002533103"
         },
         {
-          "nome": "Ivone Chagas",
+          "nome": "MARIA IVONEIDE OLIVEIRA CHAGAS",
           "partido": "—",
           "votos": 6810,
           "num": "4343",
-          "sq": "30002533101",
-          "foto": "fotos/30002533101.jpg"
+          "sq": "30002533101"
         },
         {
-          "nome": "Paulo Lemos",
+          "nome": "PAULO CESAR LEMOS DE OLIVEIRA",
           "partido": "—",
           "votos": 16242,
           "num": "1350",
-          "sq": "30002533100",
-          "foto": "fotos/30002533100.jpg"
+          "sq": "30002533100"
         },
         {
-          "nome": "Professora Ivanéia",
+          "nome": "IVANEIA DE SOUZA ALVES",
           "partido": "—",
           "votos": 756,
           "num": "1313",
-          "sq": "30002533097",
-          "foto": "fotos/30002533097.jpg"
+          "sq": "30002533097"
         },
         {
-          "nome": "Camilo Capiberibe",
+          "nome": "CARLOS CAMILO GOES CAPIBERIBE",
           "partido": "—",
           "votos": 6296,
           "num": "1340",
-          "sq": "30002533104",
-          "foto": "fotos/30002533104.jpg"
+          "sq": "30002533104"
         },
         {
-          "nome": "Dudão Costa",
+          "nome": "JOAO DA SILVA COSTA",
           "partido": "—",
           "votos": 3509,
           "num": "6522",
-          "sq": "30002533098",
-          "foto": "fotos/30002533098.jpg"
+          "sq": "30002533098"
         },
         {
-          "nome": "Professora Marcivânia",
+          "nome": "MARCIVANIA DO SOCORRO DA ROCHA FLEXA",
           "partido": "—",
           "votos": 17913,
           "num": "6565",
-          "sq": "30002533096",
-          "foto": "fotos/30002533096.jpg"
+          "sq": "30002533096"
         },
         {
-          "nome": "Professora Vivian",
+          "nome": "VIVIAN REGIA BANDEIRA DA SILVA",
           "partido": "—",
           "votos": 225,
           "num": "6556",
-          "sq": "30002533102",
-          "foto": "fotos/30002533102.jpg"
+          "sq": "30002533102"
         },
         {
-          "nome": "Andrew Costa",
+          "nome": "ANDREW AURÉLIO PINTO DE ALMEIDA COSTA",
           "partido": "—",
           "votos": 1454,
           "num": "5050",
-          "sq": "30002532428",
-          "foto": "fotos/30002532428.jpg"
+          "sq": "30002532428"
         },
         {
-          "nome": "Ramona Matarazzo",
+          "nome": "RAMONA TAYNÁ PANTOJA FERREIRA",
           "partido": "—",
           "votos": 230,
           "num": "5013",
-          "sq": "30002532427",
-          "foto": "fotos/30002532427.jpg"
+          "sq": "30002532427"
         },
         {
-          "nome": "Prof. Gil Barbosa",
+          "nome": "GILDOVAL FARIAS BARBOSA",
           "partido": "—",
           "votos": 111,
           "num": "5080",
-          "sq": "30002532426",
-          "foto": "fotos/30002532426.jpg"
+          "sq": "30002532426"
         },
         {
-          "nome": "Cris Nunes",
+          "nome": "CRISTIANE NUNES DA SILVA",
           "partido": "—",
           "votos": 267,
           "num": "1818",
-          "sq": "30002532429",
-          "foto": "fotos/30002532429.jpg"
+          "sq": "30002532429"
         },
         {
-          "nome": "Jawaruwa Wajãpi",
+          "nome": "JAWARUWA WAIÃPI",
           "partido": "—",
           "votos": 114,
           "num": "1834",
-          "sq": "30002532425",
-          "foto": "fotos/30002532425.jpg"
+          "sq": "30002532425"
         },
         {
-          "nome": "Marcia Nery",
+          "nome": "MARCIA LUIZA SOUZA NERY",
           "partido": "—",
           "votos": 29,
           "num": "1420",
-          "sq": "30002549915",
-          "foto": "fotos/30002549915.jpg"
+          "sq": "30002549915"
         },
         {
-          "nome": "Luy Ricardo",
+          "nome": "LUI RICARDO DE SOUSA BARBOSA",
           "partido": "—",
           "votos": 359,
           "num": "1414",
-          "sq": "30002549917",
-          "foto": "fotos/30002549917.jpg"
+          "sq": "30002549917"
         },
         {
-          "nome": "Israel dos Santos",
+          "nome": "ISRAEL DOS SANTOS GOMES",
           "partido": "—",
           "votos": 241,
           "num": "1400",
-          "sq": "30002549914",
-          "foto": "fotos/30002549914.jpg"
+          "sq": "30002549914"
         },
         {
-          "nome": "Meire Salviano",
+          "nome": "ROSEMEIRE SALVIANO PEREIRA",
           "partido": "—",
           "votos": 99,
           "num": "1401",
-          "sq": "30002549916",
-          "foto": "fotos/30002549916.jpg"
+          "sq": "30002549916"
         },
         {
-          "nome": "Bruno Borges",
+          "nome": "BRUNO BORGES LIMA",
           "partido": "—",
           "votos": 89,
           "num": "1415",
-          "sq": "30002549913",
-          "foto": "fotos/30002549913.jpg"
+          "sq": "30002549913"
         },
         {
-          "nome": "Francisca Favacho",
+          "nome": "FRANCISCA FERREIRA FAVACHO",
           "partido": "—",
           "votos": 9746,
           "num": "1515",
-          "sq": "30002549848",
-          "foto": "fotos/30002549848.jpg"
+          "sq": "30002549848"
         },
         {
-          "nome": "Lucas da Gazeta",
+          "nome": "LUCAS CHAVES MALAQUIAS DE ASSIS",
           "partido": "—",
           "votos": 4809,
           "num": "1516",
-          "sq": "30002549852",
-          "foto": "fotos/30002549852.jpg"
+          "sq": "30002549852"
         },
         {
-          "nome": "Daldeia",
+          "nome": "KAURI WAIÃPI",
           "partido": "—",
           "votos": 1889,
           "num": "1526",
-          "sq": "30002549849",
-          "foto": "fotos/30002549849.jpg"
+          "sq": "30002549849"
         },
         {
-          "nome": "Alinne Madeireiro",
+          "nome": "ALINNE CRIS NASCIMENTO DA SILVA PEREIRA",
           "partido": "—",
           "votos": 950,
           "num": "1522",
-          "sq": "30002554423",
-          "foto": "fotos/30002554423.jpg"
+          "sq": "30002554423"
         },
         {
-          "nome": "Rômulo Monteiro",
+          "nome": "ROMULO FERREIRA MONTEIRO",
           "partido": "—",
           "votos": 761,
           "num": "1580",
-          "sq": "30002549851",
-          "foto": "fotos/30002549851.jpg"
+          "sq": "30002549851"
         },
         {
-          "nome": "Irmã Maria",
+          "nome": "MARIENE RODRIGUES DE SOUSA",
           "partido": "—",
           "votos": 252,
           "num": "1599",
-          "sq": "30002549846",
-          "foto": "fotos/30002549846.jpg"
+          "sq": "30002549846"
         },
         {
-          "nome": "Elizaura da Anápolis",
+          "nome": "MARIA ELIZAURA NUNES VIANA",
           "partido": "—",
           "votos": 6380,
           "num": "1555",
-          "sq": "30002549854",
-          "foto": "fotos/30002549854.jpg"
+          "sq": "30002549854"
         },
         {
-          "nome": "Helder",
+          "nome": "HELDER JOSE CARNEIRO DE SOUZA",
           "partido": "—",
           "votos": 870,
           "num": "1511",
-          "sq": "30002549850",
-          "foto": "fotos/30002549850.jpg"
+          "sq": "30002549850"
         },
         {
-          "nome": "Maria Orlanda",
+          "nome": "MARIA ORLANDA MARQUES GARCIA",
           "partido": "—",
           "votos": 1376,
           "num": "1545",
-          "sq": "30002549847",
-          "foto": "fotos/30002549847.jpg"
+          "sq": "30002549847"
         },
         {
-          "nome": "Welton Barreiros",
+          "nome": "WELTON BARREIROS ALVINO",
           "partido": "—",
           "votos": 987,
           "num": "1210",
-          "sq": "30002532845",
-          "foto": "fotos/30002532845.jpg"
+          "sq": "30002532845"
         },
         {
-          "nome": "Professora Katia Paulino",
+          "nome": "KÁTIA PAULINO DOS SANTOS",
           "partido": "—",
           "votos": 2258,
           "num": "1220",
-          "sq": "30002532846",
-          "foto": "fotos/30002532846.jpg"
+          "sq": "30002532846"
         },
         {
-          "nome": "Lau Causa Animal",
+          "nome": "LAUDENICE FERREIRA MONTEIRO",
           "partido": "—",
           "votos": 787,
           "num": "1215",
-          "sq": "30002532848",
-          "foto": "fotos/30002532848.jpg"
+          "sq": "30002532848"
         },
         {
-          "nome": "Josenildo",
+          "nome": "JOSENILDO SANTOS ABRANTES",
           "partido": "—",
           "votos": 26453,
           "num": "1212",
-          "sq": "30002532841",
-          "foto": "fotos/30002532841.jpg"
+          "sq": "30002532841"
         },
         {
-          "nome": "Isabel Nogueira",
+          "nome": "MARIA ISABEL NOGUEIRA DE SOUSA",
           "partido": "—",
           "votos": 8112,
           "num": "1213",
-          "sq": "30002532840",
-          "foto": "fotos/30002532840.jpg"
+          "sq": "30002532840"
         },
         {
-          "nome": "Jesus Pontes",
+          "nome": "RUZIELY DE JESUS PONTES DA SILVA",
           "partido": "—",
           "votos": 14031,
           "num": "1234",
-          "sq": "30002532844",
-          "foto": "fotos/30002532844.jpg"
+          "sq": "30002532844"
         },
         {
-          "nome": "Kleber Karipuna",
+          "nome": "KLEBER LUIZ SANTOS DOS SANTOS",
           "partido": "—",
           "votos": 715,
           "num": "1200",
-          "sq": "30002532847",
-          "foto": "fotos/30002532847.jpg"
+          "sq": "30002532847"
         },
         {
-          "nome": "Dorinaldo Malafaia",
+          "nome": "DORINALDO BARBOSA MALAFAIA",
           "partido": "—",
           "votos": 19382,
           "num": "1222",
-          "sq": "30002532842",
-          "foto": "fotos/30002532842.jpg"
+          "sq": "30002532842"
         },
         {
-          "nome": "Pastor Solangelo",
+          "nome": "SOLANGELO FONSECA DA COSTA",
           "partido": "—",
           "votos": 10208,
           "num": "1233",
-          "sq": "30002532843",
-          "foto": "fotos/30002532843.jpg"
+          "sq": "30002532843"
         },
         {
-          "nome": "Kamille Almeida",
+          "nome": "DIENY KAMILLE LIMA DE ALMEIDA COIMBRA",
           "partido": "—",
           "votos": 3409,
           "num": "2030",
-          "sq": "30002530509",
-          "foto": "fotos/30002530509.jpg"
+          "sq": "30002530509"
         },
         {
-          "nome": "Dr. Vinicius Reis",
+          "nome": "VINICIUS ARAUJO DE SOUSA REIS",
           "partido": "—",
           "votos": 14255,
           "num": "2023",
-          "sq": "30002530513",
-          "foto": "fotos/30002530513.jpg"
+          "sq": "30002530513"
         },
         {
-          "nome": "Joel Cavalcante",
+          "nome": "JOEL VITOR DA COSTA CAVALCANTE",
           "partido": "—",
           "votos": 942,
           "num": "2022",
-          "sq": "30002530511",
-          "foto": "fotos/30002530511.jpg"
+          "sq": "30002530511"
         },
         {
-          "nome": "Mayla Carvalho",
+          "nome": "MAYLA KALIME MATOS CARVALHO",
           "partido": "—",
           "votos": 8636,
           "num": "2010",
-          "sq": "30002530512",
-          "foto": "fotos/30002530512.jpg"
+          "sq": "30002530512"
         },
         {
-          "nome": "Sandra Lacerda",
+          "nome": "SANDRA DOS SANTOS LACERDA",
           "partido": "—",
           "votos": 10785,
           "num": "2020",
-          "sq": "30002530516",
-          "foto": "fotos/30002530516.jpg"
+          "sq": "30002530516"
         },
         {
-          "nome": "Professora Goreth",
+          "nome": "MARIA GORETH DA SILVA E SOUSA",
           "partido": "—",
           "votos": 3460,
           "num": "2027",
-          "sq": "30002530508",
-          "foto": "fotos/30002530508.jpg"
+          "sq": "30002530508"
         },
         {
-          "nome": "Alexandre Azevedo",
+          "nome": "ALEXANDRE RAMOS DA COSTA",
           "partido": "—",
           "votos": 14973,
           "num": "2055",
-          "sq": "30002530510",
-          "foto": "fotos/30002530510.jpg"
+          "sq": "30002530510"
         },
         {
-          "nome": "Dra. Erica",
+          "nome": "ERICA ARANHA DE SOUSA AYMORÉ",
           "partido": "—",
           "votos": 15358,
           "num": "2000",
-          "sq": "30002530514",
-          "foto": "fotos/30002530514.jpg"
+          "sq": "30002530514"
         },
         {
-          "nome": "Kassyo Ramos",
+          "nome": "KASSYO SANTOS RAMOS",
           "partido": "—",
           "votos": 8393,
           "num": "2026",
-          "sq": "30002530515",
-          "foto": "fotos/30002530515.jpg"
+          "sq": "30002530515"
         },
         {
-          "nome": "Pr. Didio",
+          "nome": "ARISTIDES DA SILVA LOPES",
           "partido": "—",
           "votos": 737,
           "num": "5522",
-          "sq": "30002532251",
-          "foto": "fotos/30002532251.jpg"
+          "sq": "30002532251"
         },
         {
-          "nome": "Relson Cardoso",
+          "nome": "RELSON DE ALMEIDA CARDOSO",
           "partido": "—",
           "votos": 2694,
           "num": "5533",
-          "sq": "30002532255",
-          "foto": "fotos/30002532255.jpg"
+          "sq": "30002532255"
         },
         {
-          "nome": "Luiz Alex",
+          "nome": "LUIZ ALEX MONTEIRO DOS SANTOS",
           "partido": "—",
           "votos": 859,
           "num": "5544",
-          "sq": "30002532248",
-          "foto": "fotos/30002532248.jpg"
+          "sq": "30002532248"
         },
         {
-          "nome": "Tia Lu",
+          "nome": "LUZIA BRITO GRUNHO",
           "partido": "—",
           "votos": 550,
           "num": "5512",
-          "sq": "30002532252",
-          "foto": "fotos/30002532252.jpg"
+          "sq": "30002532252"
         },
         {
-          "nome": "Dilson Borges",
+          "nome": "GIODILSON PINHEIRO BORGES",
           "partido": "—",
           "votos": 668,
           "num": "5515",
-          "sq": "30002532247",
-          "foto": "fotos/30002532247.jpg"
+          "sq": "30002532247"
         },
         {
-          "nome": "Nanda",
+          "nome": "FERNANDA DOS SANTOS COSTA",
           "partido": "—",
           "votos": 1109,
           "num": "5500",
-          "sq": "30002532254",
-          "foto": "fotos/30002532254.jpg"
+          "sq": "30002532254"
         },
         {
-          "nome": "Kelly Dantas",
+          "nome": "KELLY DANTAS DE VASCONCELOS",
           "partido": "—",
           "votos": 863,
           "num": "5555",
-          "sq": "30002554527",
-          "foto": "fotos/30002554527.jpg"
+          "sq": "30002554527"
         },
         {
-          "nome": "Leda Sadala",
+          "nome": "LEDA MARIA SADALA BRITO",
           "partido": "—",
           "votos": 865,
           "num": "5577",
-          "sq": "30002532250",
-          "foto": "fotos/30002532250.jpg"
+          "sq": "30002532250"
         },
         {
-          "nome": "Augusto Aguiar",
+          "nome": "ANTONIO AUGUSTO DE AGUIAR",
           "partido": "—",
           "votos": 279,
           "num": "5510",
-          "sq": "30002532253",
-          "foto": "fotos/30002532253.jpg"
+          "sq": "30002532253"
         },
         {
-          "nome": "Professora Rilany Silva",
+          "nome": "RILANY RAFAELA MIRANDA SILVA",
           "partido": "—",
           "votos": 40,
           "num": "3026",
-          "sq": "30002530020",
-          "foto": "fotos/30002530020.jpg"
+          "sq": "30002530020"
         },
         {
-          "nome": "Iranei Lopes",
+          "nome": "IRANEI LOPES OLIVEIRA",
           "partido": "—",
           "votos": 284,
           "num": "3030",
-          "sq": "30002530019",
-          "foto": "fotos/30002530019.jpg"
+          "sq": "30002530019"
         },
         {
-          "nome": "Beth Garcia",
+          "nome": "MARIA BERNADETH SILVA GARCIA",
           "partido": "—",
           "votos": 62,
           "num": "3065",
-          "sq": "30002530016",
-          "foto": "fotos/30002530016.jpg"
+          "sq": "30002530016"
         },
         {
-          "nome": "Edileuza Rodrigues",
+          "nome": "EDILEUZA RODRIGUES PEREIRA",
           "partido": "—",
           "votos": 27,
           "num": "3099",
-          "sq": "30002530017",
-          "foto": "fotos/30002530017.jpg"
+          "sq": "30002530017"
         },
         {
-          "nome": "Luisão",
+          "nome": "LUÍS GUILHERME ARAÚJO MOREIRA",
           "partido": "—",
           "votos": 32,
           "num": "3088",
-          "sq": "30002530018",
-          "foto": "fotos/30002530018.jpg"
+          "sq": "30002530018"
         },
         {
-          "nome": "Wilguer Carvalho",
+          "nome": "WILGUER CARVALHO DA SILVA",
           "partido": "—",
           "votos": 32,
           "num": "2700",
-          "sq": "30002552029",
-          "foto": "fotos/30002552029.jpg"
+          "sq": "30002552029"
         },
         {
-          "nome": "Shirley Amaral",
+          "nome": "SHIRLEI GOMES AMARAL",
           "partido": "—",
           "votos": 22,
           "num": "2719",
-          "sq": "30002552022",
-          "foto": "fotos/30002552022.jpg"
+          "sq": "30002552022"
         },
         {
-          "nome": "Eliada Santos",
+          "nome": "ELIADA DOS SANTOS FORO",
           "partido": "—",
           "votos": 7,
           "num": "2770",
-          "sq": "30002552028",
-          "foto": "fotos/30002552028.jpg"
+          "sq": "30002552028"
         },
         {
-          "nome": "Pimpolho",
+          "nome": "WESLEN FIGUEIREDO DOS SANTOS",
           "partido": "—",
           "votos": 13,
           "num": "2777",
-          "sq": "30002552023",
-          "foto": "fotos/30002552023.jpg"
+          "sq": "30002552023"
         },
         {
-          "nome": "Robson Gualberto",
+          "nome": "ROBSON MARCOS GUALBERTO DO CARMO",
           "partido": "—",
           "votos": 308,
           "num": "2727",
-          "sq": "30002552027",
-          "foto": "fotos/30002552027.jpg"
+          "sq": "30002552027"
         },
         {
-          "nome": "Carmina Rodrigues",
+          "nome": "CARMINA DE OLIVEIRA RODRIGUES",
           "partido": "—",
           "votos": 10,
           "num": "2722",
-          "sq": "30002552025",
-          "foto": "fotos/30002552025.jpg"
+          "sq": "30002552025"
         }
       ]
     },
@@ -815,295 +717,259 @@
       "proportional": true,
       "candidatos": [
         {
-          "nome": "Dr. Hugo",
+          "nome": "HUGO BARROSO SILVA",
           "partido": "—",
           "votos": 397,
           "num": "10333",
-          "sq": "30002549897",
-          "foto": "fotos/30002549897.jpg"
+          "sq": "30002549897"
         },
         {
-          "nome": "Sargento Geovana",
+          "nome": "JEOVANA DA CONCEICAO PEREIRA",
           "partido": "—",
           "votos": 146,
           "num": "10555",
-          "sq": "30002549875",
-          "foto": "fotos/30002549875.jpg"
+          "sq": "30002549875"
         },
         {
-          "nome": "Débora Martins",
+          "nome": "DEBORA MARTINS SARMENTO",
           "partido": "—",
           "votos": 139,
           "num": "10010",
-          "sq": "30002549890",
-          "foto": "fotos/30002549890.jpg"
+          "sq": "30002549890"
         },
         {
-          "nome": "Careca da Talentus",
+          "nome": "EDINOELSON PEREIRA DA TRINDADE",
           "partido": "—",
           "votos": 2801,
           "num": "10110",
-          "sq": "30002549876",
-          "foto": "fotos/30002549876.jpg"
+          "sq": "30002549876"
         },
         {
-          "nome": "Coronel André Dias",
+          "nome": "ANDRE LUIZ DIAS DA COSTA",
           "partido": "—",
           "votos": 1048,
           "num": "10190",
-          "sq": "30002549891",
-          "foto": "fotos/30002549891.jpg"
+          "sq": "30002549891"
         },
         {
-          "nome": "Coronel Flexa",
+          "nome": "ARNÓBIO FLEXA NASCIMENTO",
           "partido": "—",
           "votos": 8098,
           "num": "10500",
-          "sq": "30002549896",
-          "foto": "fotos/30002549896.jpg"
+          "sq": "30002549896"
         },
         {
-          "nome": "Bené do Plutão",
+          "nome": "JOSE BENEDITO MOREIRA",
           "partido": "—",
           "votos": 772,
           "num": "10100",
-          "sq": "30002549886",
-          "foto": "fotos/30002549886.jpg"
+          "sq": "30002549886"
         },
         {
-          "nome": "Teka do Jory",
+          "nome": "ALDICLEIA LIRA GOES",
           "partido": "—",
           "votos": 7977,
           "num": "10300",
-          "sq": "30002554526",
-          "foto": "fotos/30002554526.jpg"
+          "sq": "30002554526"
         },
         {
-          "nome": "Telma Nery",
+          "nome": "TELMA ADRIANA NERY PAIVA",
           "partido": "—",
           "votos": 8545,
           "num": "10000",
-          "sq": "30002549894",
-          "foto": "fotos/30002549894.jpg"
+          "sq": "30002549894"
         },
         {
-          "nome": "Karla Samila",
+          "nome": "KARLA SAMILA GOMES SILVA",
           "partido": "—",
           "votos": 193,
           "num": "10321",
-          "sq": "30002549879",
-          "foto": "fotos/30002549879.jpg"
+          "sq": "30002549879"
         },
         {
-          "nome": "Dr Renan Rosas",
+          "nome": "RENAN DA SILVA ROSAS",
           "partido": "—",
           "votos": 1812,
           "num": "10777",
-          "sq": "30002549887",
-          "foto": "fotos/30002549887.jpg"
+          "sq": "30002549887"
         },
         {
-          "nome": "Jaime Perez",
+          "nome": "JAIME DA SILVA PEREZ",
           "partido": "—",
           "votos": 8222,
           "num": "10789",
-          "sq": "30002549877",
-          "foto": "fotos/30002549877.jpg"
+          "sq": "30002549877"
         },
         {
-          "nome": "Hildegard Gurgel",
+          "nome": "HILDEGARD DE AZEVEDO GURGEL",
           "partido": "—",
           "votos": 12357,
           "num": "10800",
-          "sq": "30002549884",
-          "foto": "fotos/30002549884.jpg"
+          "sq": "30002549884"
         },
         {
-          "nome": "Estefane Raposa",
+          "nome": "ESTEFANE PINHEIRO DOS SANTOS",
           "partido": "—",
           "votos": 29,
           "num": "10144",
-          "sq": "30002549881",
-          "foto": "fotos/30002549881.jpg"
+          "sq": "30002549881"
         },
         {
-          "nome": "Dudu Barbosa",
+          "nome": "CARLOS EDUARDO PIMENTEL BARBOSA",
           "partido": "—",
           "votos": 6107,
           "num": "10369",
-          "sq": "30002549892",
-          "foto": "fotos/30002549892.jpg"
+          "sq": "30002549892"
         },
         {
-          "nome": "Odilson Nunes",
+          "nome": "ODILSON SERRA NUNES",
           "partido": "—",
           "votos": 2678,
           "num": "10111",
-          "sq": "30002549883",
-          "foto": "fotos/30002549883.jpg"
+          "sq": "30002549883"
         },
         {
-          "nome": "Dr Marcos Paulo",
+          "nome": "MARCOS PAULO BERTOLO",
           "partido": "—",
           "votos": 928,
           "num": "10123",
-          "sq": "30002549898",
-          "foto": "fotos/30002549898.jpg"
+          "sq": "30002549898"
         },
         {
-          "nome": "Professor Morpheu",
+          "nome": "DIEGO JOSE MORPHEU FERREIRA MENDES",
           "partido": "—",
           "votos": 868,
           "num": "10700",
-          "sq": "30002549882",
-          "foto": "fotos/30002549882.jpg"
+          "sq": "30002549882"
         },
         {
-          "nome": "Dudu Tavares",
+          "nome": "EDUARDO DOS SANTOS TAVARES",
           "partido": "—",
           "votos": 2826,
           "num": "10580",
-          "sq": "30002549878",
-          "foto": "fotos/30002549878.jpg"
+          "sq": "30002549878"
         },
         {
-          "nome": "Kinovak",
+          "nome": "KINOVAK MARQUES TOURINHO",
           "partido": "—",
           "votos": 9978,
           "num": "10999",
-          "sq": "30002549880",
-          "foto": "fotos/30002549880.jpg"
+          "sq": "30002549880"
         },
         {
-          "nome": "Rayfran Beirão",
+          "nome": "RAYFRAN MACEDO BARROSO",
           "partido": "—",
           "votos": 7301,
           "num": "10678",
-          "sq": "30002549889",
-          "foto": "fotos/30002549889.jpg"
+          "sq": "30002549889"
         },
         {
-          "nome": "Ennio Cavalcante",
+          "nome": "ENNIO DANILO DE ALMEIDA CAVALCANTE",
           "partido": "—",
           "votos": 1929,
           "num": "10699",
-          "sq": "30002549874",
-          "foto": "fotos/30002549874.jpg"
+          "sq": "30002549874"
         },
         {
-          "nome": "Herison Tupan",
+          "nome": "HERISON ALEX DA SILVA DUARTE",
           "partido": "—",
           "votos": 89,
           "num": "20555",
-          "sq": "30002532024",
-          "foto": "fotos/30002532024.jpg"
+          "sq": "30002532024"
         },
         {
-          "nome": "Carlos Murilo",
+          "nome": "CARLOS MURILO PINHEIRO",
           "partido": "—",
           "votos": 3023,
           "num": "20777",
-          "sq": "30002532017",
-          "foto": "fotos/30002532017.jpg"
+          "sq": "30002532017"
         },
         {
-          "nome": "Sandra Alcantara",
+          "nome": "SANDRA REGINA MARTINS MACIEL ALCANTARA",
           "partido": "—",
           "votos": 740,
           "num": "20111",
-          "sq": "30002532025",
-          "foto": "fotos/30002532025.jpg"
+          "sq": "30002532025"
         },
         {
-          "nome": "Cesar Farias",
+          "nome": "CESAR MACEDO DE FARIAS",
           "partido": "—",
           "votos": 168,
           "num": "20321",
-          "sq": "30002532019",
-          "foto": "fotos/30002532019.jpg"
+          "sq": "30002532019"
         },
         {
-          "nome": "Jorginho Maciel",
+          "nome": "JORGE MACIEL DOS SANTOS",
           "partido": "—",
           "votos": 203,
           "num": "20223",
-          "sq": "30002532020",
-          "foto": "fotos/30002532020.jpg"
+          "sq": "30002532020"
         },
         {
-          "nome": "Dra Vânia Fontoura",
+          "nome": "VANIA MARIA FONTOURA MOREIRA",
           "partido": "—",
           "votos": 155,
           "num": "20300",
-          "sq": "30002532031",
-          "foto": "fotos/30002532031.jpg"
+          "sq": "30002532031"
         },
         {
-          "nome": "Alan Figueiredo",
+          "nome": "ALAN FIGUEIREDO BARROS",
           "partido": "—",
           "votos": 319,
           "num": "20123",
-          "sq": "30002532021",
-          "foto": "fotos/30002532021.jpg"
+          "sq": "30002532021"
         },
         {
-          "nome": "Claudinha",
+          "nome": "CLAUDIA DIAS SABINO",
           "partido": "—",
           "votos": 383,
           "num": "20500",
-          "sq": "30002532035",
-          "foto": "fotos/30002532035.jpg"
+          "sq": "30002532035"
         },
         {
-          "nome": "Dr. Angelo",
+          "nome": "ANGELO DE SOUZA FERREIRA",
           "partido": "—",
           "votos": 868,
           "num": "20333",
-          "sq": "30002532027",
-          "foto": "fotos/30002532027.jpg"
+          "sq": "30002532027"
         },
         {
-          "nome": "Dr. Sandro Carvalho",
+          "nome": "SANDRO DOS SANTOS CARVALHO",
           "partido": "—",
           "votos": 157,
           "num": "20666",
-          "sq": "30002532032",
-          "foto": "fotos/30002532032.jpg"
+          "sq": "30002532032"
         },
         {
-          "nome": "Elenice",
+          "nome": "ELENICE MARIA MARMETT SCHERER",
           "partido": "—",
           "votos": 3271,
           "num": "20200",
-          "sq": "30002532040",
-          "foto": "fotos/30002532040.jpg"
+          "sq": "30002532040"
         },
         {
-          "nome": "Cristina Almeida",
+          "nome": "MARIA CRISTINA DO ROSARIO ALMEIDA MENDES",
           "partido": "—",
           "votos": 1778,
           "num": "20201",
-          "sq": "30002532023",
-          "foto": "fotos/30002532023.jpg"
+          "sq": "30002532023"
         },
         {
-          "nome": "Laene Dantas",
+          "nome": "LAENE SILVIA DANTAS FERREIRA",
           "partido": "—",
           "votos": 210,
           "num": "20222",
-          "sq": "30002532030",
-          "foto": "fotos/30002532030.jpg"
+          "sq": "30002532030"
         },
         {
-          "nome": "Prof. Bené Bingota",
+          "nome": "BENEDITO DA GAMA MACHADO",
           "partido": "—",
           "votos": 900,
           "num": "20789",
-          "sq": "30002532033",
-          "foto": "fotos/30002532033.jpg"
+          "sq": "30002532033"
         },
         {
-          "nome": "Jucelino Fernandes",
+          "nome": "JUCELINO FERNANDES",
           "partido": "—",
           "votos": 243,
           "num": "20888",
@@ -1111,167 +977,147 @@
           "foto": "fotos/30002532029.jpg"
         },
         {
-          "nome": "Prof. Rogério Lima",
+          "nome": "ROGÉRIO SANTOS LIMA",
           "partido": "—",
           "votos": 329,
           "num": "20220",
-          "sq": "30002532026",
-          "foto": "fotos/30002532026.jpg"
+          "sq": "30002532026"
         },
         {
-          "nome": "João Mendonça",
+          "nome": "JOÃO MARCO DY SÁ Y MENDONÇA",
           "partido": "—",
           "votos": 8736,
           "num": "20800",
-          "sq": "30002532034",
-          "foto": "fotos/30002532034.jpg"
+          "sq": "30002532034"
         },
         {
-          "nome": "Israel Santos",
+          "nome": "ISRAEL DOS SANTOS COSTA",
           "partido": "—",
           "votos": 38,
           "num": "20416",
-          "sq": "30002532018",
-          "foto": "fotos/30002532018.jpg"
+          "sq": "30002532018"
         },
         {
-          "nome": "Mario Bianchi",
+          "nome": "MARIO ANTONIO BIANCHI",
           "partido": "—",
           "votos": 637,
           "num": "20000",
-          "sq": "30002532036",
-          "foto": "fotos/30002532036.jpg"
+          "sq": "30002532036"
         },
         {
-          "nome": "Julia Soares",
+          "nome": "RUANY CAMILA SOARES DA SILVA",
           "partido": "—",
           "votos": 351,
           "num": "20100",
-          "sq": "30002532028",
-          "foto": "fotos/30002532028.jpg"
+          "sq": "30002532028"
         },
         {
-          "nome": "Prof. Ivanildo Luz",
+          "nome": "IVANILDO LUCIANO DA LUZ",
           "partido": "—",
           "votos": 325,
           "num": "20120",
-          "sq": "30002532037",
-          "foto": "fotos/30002532037.jpg"
+          "sq": "30002532037"
         },
         {
-          "nome": "R Nelson",
+          "nome": "ERRINELSON VIEIRA PIMENTEL",
           "partido": "—",
           "votos": 10286,
           "num": "20193",
-          "sq": "30002532038",
-          "foto": "fotos/30002532038.jpg"
+          "sq": "30002532038"
         },
         {
-          "nome": "Costa Filho",
+          "nome": "JOSE RIBAMAR COSTA FILHO",
           "partido": "—",
           "votos": 346,
           "num": "20155",
-          "sq": "30002532016",
-          "foto": "fotos/30002532016.jpg"
+          "sq": "30002532016"
         },
         {
-          "nome": "Nanda Cabral",
+          "nome": "FERNANDA PAULA ALCANTARA DE VEIGA CABRAL",
           "partido": "—",
           "votos": 495,
           "num": "20180",
-          "sq": "30002532022",
-          "foto": "fotos/30002532022.jpg"
+          "sq": "30002532022"
         },
         {
-          "nome": "Zeneide Costa",
+          "nome": "ZENEIDE DA SILVA COSTA",
           "partido": "—",
           "votos": 3516,
           "num": "13456",
-          "sq": "30002533116",
-          "foto": "fotos/30002533116.jpg"
+          "sq": "30002533116"
         },
         {
-          "nome": "Carlos Carmezim",
+          "nome": "JOSÉ CARLOS SILVA CARMEZIM",
           "partido": "—",
           "votos": 264,
           "num": "13047",
-          "sq": "30002533121",
-          "foto": "fotos/30002533121.jpg"
+          "sq": "30002533121"
         },
         {
-          "nome": "Van Vilhena",
+          "nome": "EDIVANDRO JOAO VILHENA DE OLIVEIRA",
           "partido": "—",
           "votos": 647,
           "num": "13130",
-          "sq": "30002533118",
-          "foto": "fotos/30002533118.jpg"
+          "sq": "30002533118"
         },
         {
-          "nome": "Jardel Eliezer",
+          "nome": "JARDEL ELIEZER OLIVEIRA SILVA",
           "partido": "—",
           "votos": 72,
           "num": "13141",
-          "sq": "30002533106",
-          "foto": "fotos/30002533106.jpg"
+          "sq": "30002533106"
         },
         {
-          "nome": "Alcinete Santos",
+          "nome": "ALCINETE FERREIRA DOS SANTOS",
           "partido": "—",
           "votos": 343,
           "num": "13333",
-          "sq": "30002533111",
-          "foto": "fotos/30002533111.jpg"
+          "sq": "30002533111"
         },
         {
-          "nome": "Manoel Araujo",
+          "nome": "MANOEL ARAUJO DO CARMO",
           "partido": "—",
           "votos": 53,
           "num": "13289",
-          "sq": "30002533117",
-          "foto": "fotos/30002533117.jpg"
+          "sq": "30002533117"
         },
         {
-          "nome": "Celisa Melo",
+          "nome": "CELISA PENNA MELO CAPELARI",
           "partido": "—",
           "votos": 199,
           "num": "13113",
-          "sq": "30002533109",
-          "foto": "fotos/30002533109.jpg"
+          "sq": "30002533109"
         },
         {
-          "nome": "Socorro Nogueira",
+          "nome": "ANTÔNIA DO SOCORRO NOGUEIRA DE SOUZA",
           "partido": "—",
           "votos": 9253,
           "num": "13123",
-          "sq": "30002533112",
-          "foto": "fotos/30002533112.jpg"
+          "sq": "30002533112"
         },
         {
-          "nome": "Alesson Cavalvante",
+          "nome": "ALESSON TOURINHO CAVALCANTE",
           "partido": "—",
           "votos": 3,
           "num": "43333",
-          "sq": "30002533110",
-          "foto": "fotos/30002533110.jpg"
+          "sq": "30002533110"
         },
         {
-          "nome": "Elindomar Silva",
+          "nome": "ELINDOMAR SILVA DA SILVA",
           "partido": "—",
           "votos": 115,
           "num": "43043",
-          "sq": "30002533114",
-          "foto": "fotos/30002533114.jpg"
+          "sq": "30002533114"
         },
         {
-          "nome": "Liliane Abreu",
+          "nome": "LILIANE CORDEIRO DE ABREU",
           "partido": "—",
           "votos": 8335,
           "num": "43456",
-          "sq": "30002533113",
-          "foto": "fotos/30002533113.jpg"
+          "sq": "30002533113"
         },
         {
-          "nome": "Edna Auzier",
+          "nome": "EDNA AUZIER",
           "partido": "—",
           "votos": 5299,
           "num": "43444",
@@ -1279,919 +1125,805 @@
           "foto": "fotos/30002533108.jpg"
         },
         {
-          "nome": "Silvia Artesã",
+          "nome": "CICERA PEREIRA SILVA ALBUQUERQUE",
           "partido": "—",
           "votos": 58,
           "num": "65222",
-          "sq": "30002533105",
-          "foto": "fotos/30002533105.jpg"
+          "sq": "30002533105"
         },
         {
-          "nome": "Professor Marcos",
+          "nome": "MARCOS DE MORAIS",
           "partido": "—",
           "votos": 284,
           "num": "65123",
-          "sq": "30002533115",
-          "foto": "fotos/30002533115.jpg"
+          "sq": "30002533115"
         },
         {
-          "nome": "Professor Raudison Sena",
+          "nome": "RAUDISON SENA DOS SANTOS",
           "partido": "—",
           "votos": 209,
           "num": "65000",
-          "sq": "30002533120",
-          "foto": "fotos/30002533120.jpg"
+          "sq": "30002533120"
         },
         {
-          "nome": "Nete Matias",
+          "nome": "DEUZINETE MATIAS DOS SANTOS",
           "partido": "—",
           "votos": 4832,
           "num": "44130",
-          "sq": "30002539112",
-          "foto": "fotos/30002539112.jpg"
+          "sq": "30002539112"
         },
         {
-          "nome": "Ofirney Sadala",
+          "nome": "OFIRNEY DA CONCEICAO SADALA",
           "partido": "—",
           "votos": 4778,
           "num": "44777",
-          "sq": "30002539121",
-          "foto": "fotos/30002539121.jpg"
+          "sq": "30002539121"
         },
         {
-          "nome": "Reginaldo Faraó",
+          "nome": "REGINALDO DA SILVA RODRIGUES",
           "partido": "—",
           "votos": 5516,
           "num": "44800",
-          "sq": "30002539108",
-          "foto": "fotos/30002539108.jpg"
+          "sq": "30002539108"
         },
         {
-          "nome": "Roseli Matos",
+          "nome": "ROSELI DE ARAUJO CORREA TEIXEIRA",
           "partido": "—",
           "votos": 3477,
           "num": "44456",
-          "sq": "30002539114",
-          "foto": "fotos/30002539114.jpg"
+          "sq": "30002539114"
         },
         {
-          "nome": "Divino Rocha",
+          "nome": "JOAO ALVARO ROCHA RODRIGUES",
           "partido": "—",
           "votos": 5350,
           "num": "44580",
-          "sq": "30002539116",
-          "foto": "fotos/30002539116.jpg"
+          "sq": "30002539116"
         },
         {
-          "nome": "Bia Pombo",
+          "nome": "ANA BEATRIZ MOREIRA POMBO",
           "partido": "—",
           "votos": 9771,
           "num": "44123",
-          "sq": "30002539120",
-          "foto": "fotos/30002539120.jpg"
+          "sq": "30002539120"
         },
         {
-          "nome": "Jorge Amanajas",
+          "nome": "JORGE EMANOEL AMANAJAS CARDOSO",
           "partido": "—",
           "votos": 8078,
           "num": "44222",
-          "sq": "30002539122",
-          "foto": "fotos/30002539122.jpg"
+          "sq": "30002539122"
         },
         {
-          "nome": "Dr. Negrão",
+          "nome": "ALBERTO SILVA NEGRAO",
           "partido": "—",
           "votos": 2709,
           "num": "44999",
-          "sq": "30002539111",
-          "foto": "fotos/30002539111.jpg"
+          "sq": "30002539111"
         },
         {
-          "nome": "Roberto Góes",
+          "nome": "ANTONIO ROBERTO RODRIGUES GOES DA SILVA",
           "partido": "—",
           "votos": 7990,
           "num": "44111",
-          "sq": "30002539124",
-          "foto": "fotos/30002539124.jpg"
+          "sq": "30002539124"
         },
         {
-          "nome": "Elizete Trindade",
+          "nome": "ELIZETE TRINDADE DA CRUZ",
           "partido": "—",
           "votos": 601,
           "num": "44577",
-          "sq": "30002539126",
-          "foto": "fotos/30002539126.jpg"
+          "sq": "30002539126"
         },
         {
-          "nome": "Beth Pelaes",
+          "nome": "ELIZABETH PELAES DOS SANTOS",
           "partido": "—",
           "votos": 3713,
           "num": "44478",
-          "sq": "30002539117",
-          "foto": "fotos/30002539117.jpg"
+          "sq": "30002539117"
         },
         {
-          "nome": "Rodolfo Vale",
+          "nome": "RODOLFO SOUSA FOLHA DO VALE",
           "partido": "—",
           "votos": 15863,
           "num": "44044",
-          "sq": "30002539119",
-          "foto": "fotos/30002539119.jpg"
+          "sq": "30002539119"
         },
         {
-          "nome": "Lucélia Quaresma",
+          "nome": "LUCELIA ARAUJO QUARESMA",
           "partido": "—",
           "votos": 2015,
           "num": "44789",
-          "sq": "30002539118",
-          "foto": "fotos/30002539118.jpg"
+          "sq": "30002539118"
         },
         {
-          "nome": "Engenheiro Angelo",
+          "nome": "ANGELO VICTOR RODRIGUES DOS SANTOS",
           "partido": "—",
           "votos": 2773,
           "num": "44444",
-          "sq": "30002539115",
-          "foto": "fotos/30002539115.jpg"
+          "sq": "30002539115"
         },
         {
-          "nome": "Aparecida Salomão",
+          "nome": "MARIA APARECIDA DOS SANTOS SALOMAO",
           "partido": "—",
           "votos": 6202,
           "num": "44700",
-          "sq": "30002539110",
-          "foto": "fotos/30002539110.jpg"
+          "sq": "30002539110"
         },
         {
-          "nome": "Paulinho Ramos",
+          "nome": "PAULO ALCEU AVILA RAMOS",
           "partido": "—",
           "votos": 3393,
           "num": "44000",
-          "sq": "30002539113",
-          "foto": "fotos/30002539113.jpg"
+          "sq": "30002539113"
         },
         {
-          "nome": "Anderson Almeida",
+          "nome": "ANDERSON RICARDO DE ALMEIDA FEIO",
           "partido": "—",
           "votos": 4519,
           "num": "44144",
-          "sq": "30002539125",
-          "foto": "fotos/30002539125.jpg"
+          "sq": "30002539125"
         },
         {
-          "nome": "Joselyo Mais Saúde",
+          "nome": "JOSELYO DE AGUIAR SOARES",
           "partido": "—",
           "votos": 7301,
           "num": "11700",
-          "sq": "30002539109",
-          "foto": "fotos/30002539109.jpg"
+          "sq": "30002539109"
         },
         {
-          "nome": "Selma de Paula",
+          "nome": "SELMA AIRES DE PAULA",
           "partido": "—",
           "votos": 462,
           "num": "11123",
-          "sq": "30002539123",
-          "foto": "fotos/30002539123.jpg"
+          "sq": "30002539123"
         },
         {
-          "nome": "Carol Monteiro",
+          "nome": "ANNE CAROLINE MONTEIRO PEREIRA",
           "partido": "—",
           "votos": 6092,
           "num": "15000",
-          "sq": "30002549863",
-          "foto": "fotos/30002549863.jpg"
+          "sq": "30002549863"
         },
         {
-          "nome": "Fulêra",
+          "nome": "OZIEL DOS SANTOS COUTINHO",
           "partido": "—",
           "votos": 178,
           "num": "15444",
-          "sq": "30002549866",
-          "foto": "fotos/30002549866.jpg"
+          "sq": "30002549866"
         },
         {
-          "nome": "Salmon Santana",
+          "nome": "SALMON DOS SANTOS SILVA SANTANA",
           "partido": "—",
           "votos": 2449,
           "num": "15222",
-          "sq": "30002549872",
-          "foto": "fotos/30002549872.jpg"
+          "sq": "30002549872"
         },
         {
-          "nome": "Aranthu",
+          "nome": "ARANTHU ADRYANNUS CAVALCANTE RAMOS",
           "partido": "—",
           "votos": 3912,
           "num": "15555",
-          "sq": "30002549868",
-          "foto": "fotos/30002549868.jpg"
+          "sq": "30002549868"
         },
         {
-          "nome": "Balieiro",
+          "nome": "AGNALDO BALIEIRO DA GAMA",
           "partido": "—",
           "votos": 567,
           "num": "15190",
-          "sq": "30002549871",
-          "foto": "fotos/30002549871.jpg"
+          "sq": "30002549871"
         },
         {
-          "nome": "Helô",
+          "nome": "HELOIZA HELENA DE OLIVEIRA SILVA",
           "partido": "—",
           "votos": 329,
           "num": "15777",
-          "sq": "30002549869",
-          "foto": "fotos/30002549869.jpg"
+          "sq": "30002549869"
         },
         {
-          "nome": "Diogo Senior",
+          "nome": "DIOGO WENCESLAU VILHENA SENIOR",
           "partido": "—",
           "votos": 10050,
           "num": "15123",
-          "sq": "30002549865",
-          "foto": "fotos/30002549865.jpg"
+          "sq": "30002549865"
         },
         {
-          "nome": "Apóstola Berenice Lazamé",
+          "nome": "BERENICE GOMES LAZAME",
           "partido": "—",
           "votos": 62,
           "num": "15321",
-          "sq": "30002549870",
-          "foto": "fotos/30002549870.jpg"
+          "sq": "30002549870"
         },
         {
-          "nome": "Jó Pereira",
+          "nome": "JO PEREIRA FERREIRA",
           "partido": "—",
           "votos": 416,
           "num": "15007",
-          "sq": "30002553615",
-          "foto": "fotos/30002553615.jpg"
+          "sq": "30002553615"
         },
         {
-          "nome": "Cleuma Duarte",
+          "nome": "ARACICLEUMA COSTA DOS SANTOS PINHEIRO",
           "partido": "—",
           "votos": 1210,
           "num": "15125",
-          "sq": "30002549867",
-          "foto": "fotos/30002549867.jpg"
+          "sq": "30002549867"
         },
         {
-          "nome": "Junior Favacho",
+          "nome": "AMIRALDO DA SILVA FAVACHO JUNIOR",
           "partido": "—",
           "votos": 8005,
           "num": "15699",
-          "sq": "30002549864",
-          "foto": "fotos/30002549864.jpg"
+          "sq": "30002549864"
         },
         {
-          "nome": "Claudio Costa",
+          "nome": "CLAUDIO JORGE SILVA COSTA",
           "partido": "—",
           "votos": 7,
           "num": "29000",
-          "sq": "30002553597",
-          "foto": "fotos/30002553597.jpg"
+          "sq": "30002553597"
         },
         {
-          "nome": "Eliana Brandão",
+          "nome": "ELIANA BRANDAO MONTEIRO",
           "partido": "—",
           "votos": 15,
           "num": "29999",
-          "sq": "30002553596",
-          "foto": "fotos/30002553596.jpg"
+          "sq": "30002553596"
         },
         {
-          "nome": "Marcelo Oliveira",
+          "nome": "MARCELO DE OLIVEIRA DO NASCIMENTO",
           "partido": "—",
           "votos": 339,
           "num": "30000",
-          "sq": "30002530075",
-          "foto": "fotos/30002530075.jpg"
+          "sq": "30002530075"
         },
         {
-          "nome": "Dr Sath",
+          "nome": "SATH FALCONY VAZ LEITE DOS SANTOS",
           "partido": "—",
           "votos": 586,
           "num": "30999",
-          "sq": "30002530078",
-          "foto": "fotos/30002530078.jpg"
+          "sq": "30002530078"
         },
         {
-          "nome": "Winnie Ataliba",
+          "nome": "WINNIE KAREN DE FARIAS LIMA PIRES",
           "partido": "—",
           "votos": 680,
           "num": "30200",
-          "sq": "30002530089",
-          "foto": "fotos/30002530089.jpg"
+          "sq": "30002530089"
         },
         {
-          "nome": "Vera da Farmácia",
+          "nome": "VERA LUCIA DOS SANTOS AGUIAR",
           "partido": "—",
           "votos": 1090,
           "num": "30321",
-          "sq": "30002530086",
-          "foto": "fotos/30002530086.jpg"
+          "sq": "30002530086"
         },
         {
-          "nome": "Dulce do Jari",
+          "nome": "DULCELINA LOPES MENDES LAUZID",
           "partido": "—",
           "votos": 77,
           "num": "30333",
-          "sq": "30002530085",
-          "foto": "fotos/30002530085.jpg"
+          "sq": "30002530085"
         },
         {
-          "nome": "Helson Freitas",
+          "nome": "HELSON ROBERTO GOMES DE FREITAS",
           "partido": "—",
           "votos": 1495,
           "num": "30123",
-          "sq": "30002530077",
-          "foto": "fotos/30002530077.jpg"
+          "sq": "30002530077"
         },
         {
-          "nome": "Natanael dos Anjos",
+          "nome": "JOSE NATANAEL LIMA DOS ANJOS",
           "partido": "—",
           "votos": 101,
           "num": "30151",
-          "sq": "30002530084",
-          "foto": "fotos/30002530084.jpg"
+          "sq": "30002530084"
         },
         {
-          "nome": "Karyna Ramos",
+          "nome": "KARYNA SANTOS RAMOS",
           "partido": "—",
           "votos": 1143,
           "num": "30222",
-          "sq": "30002530076",
-          "foto": "fotos/30002530076.jpg"
+          "sq": "30002530076"
         },
         {
-          "nome": "Daniela Fortunato",
+          "nome": "DANIELA FORTUNATO BARBOSA DE LIMA",
           "partido": "—",
           "votos": 62,
           "num": "30300",
-          "sq": "30002530082",
-          "foto": "fotos/30002530082.jpg"
+          "sq": "30002530082"
         },
         {
-          "nome": "Waldeir",
+          "nome": "WALDEIR GARCIA RIBEIRO",
           "partido": "—",
           "votos": 1695,
           "num": "30111",
-          "sq": "30002530083",
-          "foto": "fotos/30002530083.jpg"
+          "sq": "30002530083"
         },
         {
-          "nome": "Alan Santos",
+          "nome": "ALAN DOS SANTOS COSTA",
           "partido": "—",
           "votos": 86,
           "num": "30192",
-          "sq": "30002530081",
-          "foto": "fotos/30002530081.jpg"
+          "sq": "30002530081"
         },
         {
-          "nome": "Ten Cel Ademar",
+          "nome": "ADEMAR CLEMENTINO LEITE",
           "partido": "—",
           "votos": 567,
           "num": "30190",
-          "sq": "30002530080",
-          "foto": "fotos/30002530080.jpg"
+          "sq": "30002530080"
         },
         {
-          "nome": "Marluce Costa",
+          "nome": "MARLUCE SILVA DA COSTA",
           "partido": "—",
           "votos": 85,
           "num": "30500",
-          "sq": "30002530090",
-          "foto": "fotos/30002530090.jpg"
+          "sq": "30002530090"
         },
         {
-          "nome": "Augusto Júnior",
+          "nome": "JOSE AUGUSTO MARCOS CARDOSO JUNIOR",
           "partido": "—",
           "votos": 90,
           "num": "30888",
-          "sq": "30002530087",
-          "foto": "fotos/30002530087.jpg"
+          "sq": "30002530087"
         },
         {
-          "nome": "Irismar Vilhena",
+          "nome": "IRISMAR VILHENA PEREIRA",
           "partido": "—",
           "votos": 91,
           "num": "30456",
-          "sq": "30002530079",
-          "foto": "fotos/30002530079.jpg"
+          "sq": "30002530079"
         },
         {
-          "nome": "Dr Yuri Alesi",
+          "nome": "YURI ALESI DA SILVA ARAUJO",
           "partido": "—",
           "votos": 862,
           "num": "30555",
-          "sq": "30002530074",
-          "foto": "fotos/30002530074.jpg"
+          "sq": "30002530074"
         },
         {
-          "nome": "Jorielson",
+          "nome": "JORIELSON BRITO NASCIMENTO",
           "partido": "—",
           "votos": 2200,
           "num": "22333",
-          "sq": "30002538143",
-          "foto": "fotos/30002538143.jpg"
+          "sq": "30002538143"
         },
         {
-          "nome": "Dr. Patrick Medrado",
+          "nome": "PATRICK DARGAINS MEDRADO",
           "partido": "—",
           "votos": 278,
           "num": "22240",
-          "sq": "30002538138",
-          "foto": "fotos/30002538138.jpg"
+          "sq": "30002538138"
         },
         {
-          "nome": "Anne Távora",
+          "nome": "ANNE TÁVORA DE ARAÚJO",
           "partido": "—",
           "votos": 868,
           "num": "22111",
-          "sq": "30002538152",
-          "foto": "fotos/30002538152.jpg"
+          "sq": "30002538152"
         },
         {
-          "nome": "Alex",
+          "nome": "ALEX DE ALMEIDA PEREIRA",
           "partido": "—",
           "votos": 4805,
           "num": "22123",
-          "sq": "30002538135",
-          "foto": "fotos/30002538135.jpg"
+          "sq": "30002538135"
         },
         {
-          "nome": "Carlos Evangelista",
+          "nome": "CARLOS RODRIGO RAMOS EVANGELISTA CARDOSO",
           "partido": "—",
           "votos": 827,
           "num": "22022",
-          "sq": "30002538142",
-          "foto": "fotos/30002538142.jpg"
+          "sq": "30002538142"
         },
         {
-          "nome": "Dr Achiles",
+          "nome": "ACHILES EDUARDO PONTES CAMPOS",
           "partido": "—",
           "votos": 2635,
           "num": "22456",
-          "sq": "30002538091",
-          "foto": "fotos/30002538091.jpg"
+          "sq": "30002538091"
         },
         {
-          "nome": "Adolfo Nery",
+          "nome": "ADOLPHO EUGENIO DE OLIVEIRA NERY FILHO",
           "partido": "—",
           "votos": 515,
           "num": "22999",
-          "sq": "30002538139",
-          "foto": "fotos/30002538139.jpg"
+          "sq": "30002538139"
         },
         {
-          "nome": "Edu Siqueira",
+          "nome": "EDUARDO HENRIQUE ANDRADE DE SIQUEIRA",
           "partido": "—",
           "votos": 2087,
           "num": "22555",
-          "sq": "30002538137",
-          "foto": "fotos/30002538137.jpg"
+          "sq": "30002538137"
         },
         {
-          "nome": "Walcimar Fonseca",
+          "nome": "WALCIMAR RIBEIRO FONSECA",
           "partido": "—",
           "votos": 1578,
           "num": "22000",
-          "sq": "30002538149",
-          "foto": "fotos/30002538149.jpg"
+          "sq": "30002538149"
         },
         {
-          "nome": "Índia Potira",
+          "nome": "CELINA MACEDO PEREIRA",
           "partido": "—",
           "votos": 62,
           "num": "22190",
-          "sq": "30002554364",
-          "foto": "fotos/30002554364.jpg"
+          "sq": "30002554364"
         },
         {
-          "nome": "Aldo Maurício",
+          "nome": "ALDO MAURICIO NASCIMENTO DOS SANTOS",
           "partido": "—",
           "votos": 857,
           "num": "22777",
-          "sq": "30002538145",
-          "foto": "fotos/30002538145.jpg"
+          "sq": "30002538145"
         },
         {
-          "nome": "Soedi",
+          "nome": "EDI DOS SANTOS SOUZA",
           "partido": "—",
           "votos": 289,
           "num": "22321",
-          "sq": "30002538150",
-          "foto": "fotos/30002538150.jpg"
+          "sq": "30002538150"
         },
         {
-          "nome": "Obreira Lene Lobo",
+          "nome": "FRANCILENE LOBO MARTINS NASCIMENTO",
           "partido": "—",
           "votos": 172,
           "num": "22101",
-          "sq": "30002538148",
-          "foto": "fotos/30002538148.jpg"
+          "sq": "30002538148"
         },
         {
-          "nome": "Dr Reinaldo Portilho",
+          "nome": "JOSE REINALDO DOS SANTOS PORTILHO",
           "partido": "—",
           "votos": 557,
           "num": "22666",
-          "sq": "30002538093",
-          "foto": "fotos/30002538093.jpg"
+          "sq": "30002538093"
         },
         {
-          "nome": "Wanna Queiroga",
+          "nome": "WANNA RAYRA SILVA DE SOUZA",
           "partido": "—",
           "votos": 206,
           "num": "22789",
-          "sq": "30002538147",
-          "foto": "fotos/30002538147.jpg"
+          "sq": "30002538147"
         },
         {
-          "nome": "Pastora Maria de Jesus",
+          "nome": "MARIA DE JESUS MENDES",
           "partido": "—",
           "votos": 460,
           "num": "22722",
-          "sq": "30002538134",
-          "foto": "fotos/30002538134.jpg"
+          "sq": "30002538134"
         },
         {
-          "nome": "Girlene Barroso",
+          "nome": "GIRLENE RODRIGUES BARROSO",
           "partido": "—",
           "votos": 82,
           "num": "22100",
-          "sq": "30002538092",
-          "foto": "fotos/30002538092.jpg"
+          "sq": "30002538092"
         },
         {
-          "nome": "Cirilo Fernandes",
+          "nome": "ANTONIO CIRILO FERNANDES BORGES",
           "partido": "—",
           "votos": 398,
           "num": "22580",
-          "sq": "30002538140",
-          "foto": "fotos/30002538140.jpg"
+          "sq": "30002538140"
         },
         {
-          "nome": "Gian do Nae",
+          "nome": "GIANCARLO DARLA PINON NERY",
           "partido": "—",
           "votos": 2550,
           "num": "22122",
-          "sq": "30002538136",
-          "foto": "fotos/30002538136.jpg"
+          "sq": "30002538136"
         },
         {
-          "nome": "Alexandre Verçosa",
+          "nome": "ALEXANDRE VERCOSA DE SOUZA",
           "partido": "—",
           "votos": 2515,
           "num": "22223",
-          "sq": "30002538144",
-          "foto": "fotos/30002538144.jpg"
+          "sq": "30002538144"
         },
         {
-          "nome": "Aranha",
+          "nome": "JOSE ARANHA NETO",
           "partido": "—",
           "votos": 2398,
           "num": "22800",
-          "sq": "30002538141",
-          "foto": "fotos/30002538141.jpg"
+          "sq": "30002538141"
         },
         {
-          "nome": "Madson Millor",
+          "nome": "MADSON MILLOR LIMA RODRIGUES",
           "partido": "—",
           "votos": 1934,
           "num": "22222",
-          "sq": "30002538090",
-          "foto": "fotos/30002538090.jpg"
+          "sq": "30002538090"
         },
         {
-          "nome": "Rogério Serrão",
+          "nome": "PAULO ROGÉRIO DA COSTA SERRÃO",
           "partido": "—",
           "votos": 3500,
           "num": "55123",
-          "sq": "30002532240",
-          "foto": "fotos/30002532240.jpg"
+          "sq": "30002532240"
         },
         {
-          "nome": "Rafael Pimentel",
+          "nome": "RAFAEL PIMENTEL FLEXA",
           "partido": "—",
           "votos": 2713,
           "num": "55190",
-          "sq": "30002532235",
-          "foto": "fotos/30002532235.jpg"
+          "sq": "30002532235"
         },
         {
-          "nome": "Deolinda Luz",
+          "nome": "DEOLINDA LUZ DO NASCIMENTO",
           "partido": "—",
           "votos": 854,
           "num": "55455",
-          "sq": "30002531191",
-          "foto": "fotos/30002531191.jpg"
+          "sq": "30002531191"
         },
         {
-          "nome": "Capitão Adriano",
+          "nome": "ADRIANO PEREIRA ALMEIDA",
           "partido": "—",
           "votos": 441,
           "num": "55666",
-          "sq": "30002532244",
-          "foto": "fotos/30002532244.jpg"
+          "sq": "30002532244"
         },
         {
-          "nome": "Ronildo Nobre",
+          "nome": "RONILDO DOS SANTOS NOBRE",
           "partido": "—",
           "votos": 4534,
           "num": "55222",
-          "sq": "30002532239",
-          "foto": "fotos/30002532239.jpg"
+          "sq": "30002532239"
         },
         {
-          "nome": "Careca Lobato",
+          "nome": "REGINALDO FERNANDES LOBATO",
           "partido": "—",
           "votos": 94,
           "num": "55122",
-          "sq": "30002532241",
-          "foto": "fotos/30002532241.jpg"
+          "sq": "30002532241"
         },
         {
-          "nome": "Prof. Carla",
+          "nome": "CARLA DIANE QUEIROZ DA COSTA",
           "partido": "—",
           "votos": 1023,
           "num": "55111",
-          "sq": "30002532234",
-          "foto": "fotos/30002532234.jpg"
+          "sq": "30002532234"
         },
         {
-          "nome": "Sebastião Filho",
+          "nome": "SEBASTIAO FILHO DE OLIVEIRA POSSA",
           "partido": "—",
           "votos": 58,
           "num": "55888",
-          "sq": "30002532242",
-          "foto": "fotos/30002532242.jpg"
+          "sq": "30002532242"
         },
         {
-          "nome": "Dary Guedes",
+          "nome": "DARIANY SARAIVA GUEDES",
           "partido": "—",
           "votos": 36,
           "num": "55789",
-          "sq": "30002531193",
-          "foto": "fotos/30002531193.jpg"
+          "sq": "30002531193"
         },
         {
-          "nome": "Lorran Barreto",
+          "nome": "LORRAN DAMASCENO BARRETO",
           "partido": "—",
           "votos": 5460,
           "num": "55055",
-          "sq": "30002531189",
-          "foto": "fotos/30002531189.jpg"
+          "sq": "30002531189"
         },
         {
-          "nome": "Franco",
+          "nome": "FRANCO AURÉLIO BRITO DE SOUZA",
           "partido": "—",
           "votos": 5566,
           "num": "55555",
-          "sq": "30002531192",
-          "foto": "fotos/30002531192.jpg"
+          "sq": "30002531192"
         },
         {
-          "nome": "Bryan Mendonça",
+          "nome": "BRYAN MENDONÇA DE MORAIS",
           "partido": "—",
           "votos": 111,
           "num": "55155",
-          "sq": "30002532246",
-          "foto": "fotos/30002532246.jpg"
+          "sq": "30002532246"
         },
         {
-          "nome": "Toinho Aguiar",
+          "nome": "ANTONIO LINDOLFO DE AGUIAR",
           "partido": "—",
           "votos": 42,
           "num": "55100",
-          "sq": "30002531187",
-          "foto": "fotos/30002531187.jpg"
+          "sq": "30002531187"
         },
         {
-          "nome": "Jacqueline Amaral",
+          "nome": "JACQUELINE MAGALHÃES AMARAL",
           "partido": "—",
           "votos": 892,
           "num": "55800",
-          "sq": "30002532237",
-          "foto": "fotos/30002532237.jpg"
+          "sq": "30002532237"
         },
         {
-          "nome": "Pr. Mezaque",
+          "nome": "MEZAQUE BAIA DE OLIVEIRA",
           "partido": "—",
           "votos": 743,
           "num": "55321",
-          "sq": "30002532238",
-          "foto": "fotos/30002532238.jpg"
+          "sq": "30002532238"
         },
         {
-          "nome": "Elaine Igreja",
+          "nome": "ELAINE RIBEIRO TAVARES DA IGREJA",
           "partido": "—",
           "votos": 4478,
           "num": "55699",
-          "sq": "30002532243",
-          "foto": "fotos/30002532243.jpg"
+          "sq": "30002532243"
         },
         {
-          "nome": "Ari Goes",
+          "nome": "ARIENZO LIMA GOES",
           "partido": "—",
           "votos": 545,
           "num": "55000",
-          "sq": "30002531190",
-          "foto": "fotos/30002531190.jpg"
+          "sq": "30002531190"
         },
         {
-          "nome": "Dr. Liliane Albuquerque",
+          "nome": "LILIANE ARAÚJO DE CARVALHO ALBUQUERQUE",
           "partido": "—",
           "votos": 5004,
           "num": "55200",
-          "sq": "30002531188",
-          "foto": "fotos/30002531188.jpg"
+          "sq": "30002531188"
         },
         {
-          "nome": "Instrutor Santos",
+          "nome": "LUIZ FELIPE MORAES DOS SANTOS",
           "partido": "—",
           "votos": 121,
           "num": "55622",
-          "sq": "30002532245",
-          "foto": "fotos/30002532245.jpg"
+          "sq": "30002532245"
         },
         {
-          "nome": "Socorro Marques",
+          "nome": "MARIA DO SOCORRO PEREIRA FONSECA",
           "partido": "—",
           "votos": 2085,
           "num": "55369",
-          "sq": "30002532236",
-          "foto": "fotos/30002532236.jpg"
+          "sq": "30002532236"
         },
         {
-          "nome": "Aldilene Souza",
+          "nome": "ALDILENE MATOS DE SOUZA",
           "partido": "—",
           "votos": 6896,
           "num": "12456",
-          "sq": "30002533721",
-          "foto": "fotos/30002533721.jpg"
+          "sq": "30002533721"
         },
         {
-          "nome": "Leila Viana",
+          "nome": "LEILA VIANA DO CARMO",
           "partido": "—",
           "votos": 156,
           "num": "12555",
-          "sq": "30002533725",
-          "foto": "fotos/30002533725.jpg"
+          "sq": "30002533725"
         },
         {
-          "nome": "Jack Jk",
+          "nome": "JACK HOUAT HARB",
           "partido": "—",
           "votos": 13278,
           "num": "12222",
-          "sq": "30002533720",
-          "foto": "fotos/30002533720.jpg"
+          "sq": "30002533720"
         },
         {
-          "nome": "Cleicy Leão",
+          "nome": "CLEICY LEÃO MIRANDA",
           "partido": "—",
           "votos": 103,
           "num": "12131",
-          "sq": "30002553947",
-          "foto": "fotos/30002553947.jpg"
+          "sq": "30002553947"
         },
         {
-          "nome": "Pastor Oliveira",
+          "nome": "CARLOS ANTONIO OLIVEIRA SANTOS",
           "partido": "—",
           "votos": 6368,
           "num": "12147",
-          "sq": "30002533727",
-          "foto": "fotos/30002533727.jpg"
+          "sq": "30002533727"
         },
         {
-          "nome": "João Pedro",
+          "nome": "JOÃO PEDRO BRITO XAVIER GÓES",
           "partido": "—",
           "votos": 17559,
           "num": "12123",
-          "sq": "30002533718",
-          "foto": "fotos/30002533718.jpg"
+          "sq": "30002533718"
         },
         {
-          "nome": "Val Dias",
+          "nome": "VALDILENE MONTEIRO DA COSTA DIAS",
           "partido": "—",
           "votos": 244,
           "num": "12345",
-          "sq": "30002553948",
-          "foto": "fotos/30002553948.jpg"
+          "sq": "30002553948"
         },
         {
-          "nome": "Jim Davis",
+          "nome": "JIM DAVIS ROCHA DE ALMEIDA",
           "partido": "—",
           "votos": 110,
           "num": "12789",
-          "sq": "30002533717",
-          "foto": "fotos/30002533717.jpg"
+          "sq": "30002533717"
         },
         {
-          "nome": "Maricley Ribeiro",
+          "nome": "MARICLEY RIBEIRO DA SILVA",
           "partido": "—",
           "votos": 93,
           "num": "12678",
-          "sq": "30002533722",
-          "foto": "fotos/30002533722.jpg"
+          "sq": "30002533722"
         },
         {
-          "nome": "Claudio do Povão",
+          "nome": "JOSE CLAUDIO DE SOUZA PELAES",
           "partido": "—",
           "votos": 109,
           "num": "12100",
-          "sq": "30002533728",
-          "foto": "fotos/30002533728.jpg"
+          "sq": "30002533728"
         },
         {
-          "nome": "Cris da Abb",
+          "nome": "CRISTINA SANTOS DE OLIVEIRA",
           "partido": "—",
           "votos": 205,
           "num": "12777",
-          "sq": "30002533723",
-          "foto": "fotos/30002533723.jpg"
+          "sq": "30002533723"
         },
         {
-          "nome": "Kleber Diniz",
+          "nome": "ANTONIO KLEBER DA LUZ DINIZ",
           "partido": "—",
           "votos": 139,
           "num": "12369",
-          "sq": "30002533726",
-          "foto": "fotos/30002533726.jpg"
+          "sq": "30002533726"
         },
         {
-          "nome": "Pastora Léia Pelaes",
+          "nome": "ROSILEIA DOS SANTOS DE OLIVEIRA PELAES",
           "partido": "—",
           "votos": 6174,
           "num": "12300",
-          "sq": "30002533719",
-          "foto": "fotos/30002533719.jpg"
+          "sq": "30002533719"
         },
         {
-          "nome": "Pastora Izamar",
+          "nome": "IZAMAR DE SENA CARDOSO",
           "partido": "—",
           "votos": 113,
           "num": "12377",
-          "sq": "30002533724",
-          "foto": "fotos/30002533724.jpg"
+          "sq": "30002533724"
         },
         {
-          "nome": "Rafael Masim",
+          "nome": "FRANCISCO RAFAEL MACIEL SIMÕES",
           "partido": "—",
           "votos": 2427,
           "num": "18193",
-          "sq": "30002533027",
-          "foto": "fotos/30002533027.jpg"
+          "sq": "30002533027"
         },
         {
-          "nome": "Riba das Mesas",
+          "nome": "JOSÉ RIBAMAR SOARES DA SILVA",
           "partido": "—",
           "votos": 21,
           "num": "18144",
-          "sq": "30002533030",
-          "foto": "fotos/30002533030.jpg"
+          "sq": "30002533030"
         },
         {
-          "nome": "Zé Roberto",
+          "nome": "JOSÉ ROBERTO AFONSO PANTOJA",
           "partido": "—",
           "votos": 1300,
           "num": "18147",
-          "sq": "30002533031",
-          "foto": "fotos/30002533031.jpg"
+          "sq": "30002533031"
         },
         {
-          "nome": "Anne Marques",
+          "nome": "ANNE CHRYSTIANE DA SILVA MARQUES",
           "partido": "—",
           "votos": 2692,
           "num": "18180",
-          "sq": "30002533025",
-          "foto": "fotos/30002533025.jpg"
+          "sq": "30002533025"
         },
         {
-          "nome": "Lobato",
+          "nome": "MANOEL DO SOCORRO DOS SANTOS LOBATO",
           "partido": "—",
           "votos": 35,
           "num": "18139",
-          "sq": "30002533019",
-          "foto": "fotos/30002533019.jpg"
+          "sq": "30002533019"
         },
         {
-          "nome": "Fabricio Furlan",
+          "nome": "FABRICIO BEVILACQUA FURLAN",
           "partido": "—",
           "votos": 6999,
           "num": "18000",
-          "sq": "30002533034",
-          "foto": "fotos/30002533034.jpg"
+          "sq": "30002533034"
         },
         {
-          "nome": "Ricardo Magno",
+          "nome": "RICARDO MAGNO PALHETA DOS SANTOS",
           "partido": "—",
           "votos": 434,
           "num": "18122",
-          "sq": "30002533023",
-          "foto": "fotos/30002533023.jpg"
+          "sq": "30002533023"
         },
         {
-          "nome": "Dayse Marques",
+          "nome": "DAYSE MARQUES",
           "partido": "—",
           "votos": 5543,
           "num": "18789",
@@ -2199,84 +1931,74 @@
           "foto": "fotos/30002533018.jpg"
         },
         {
-          "nome": "Professora Dalva",
+          "nome": "MARIA LUCIDALVA MENEZES DA SILVA",
           "partido": "—",
           "votos": 39,
           "num": "18222",
-          "sq": "30002533022",
-          "foto": "fotos/30002533022.jpg"
+          "sq": "30002533022"
         },
         {
-          "nome": "Dr. Victor Amoras",
+          "nome": "VICTOR ANDRÉ DE FREITAS AMORAS",
           "partido": "—",
           "votos": 9383,
           "num": "18001",
-          "sq": "30002533021",
-          "foto": "fotos/30002533021.jpg"
+          "sq": "30002533021"
         },
         {
-          "nome": "Chiquinho do Povo",
+          "nome": "FRANCISCO DE ASSIS RODRIGUES DA SILVA",
           "partido": "—",
           "votos": 82,
           "num": "18777",
-          "sq": "30002533032",
-          "foto": "fotos/30002533032.jpg"
+          "sq": "30002533032"
         },
         {
-          "nome": "Simone Karipuna",
+          "nome": "SIMONE VIDAL DA SILVA",
           "partido": "—",
           "votos": 3003,
           "num": "18888",
-          "sq": "30002533033",
-          "foto": "fotos/30002533033.jpg"
+          "sq": "30002533033"
         },
         {
-          "nome": "Harife Viegas",
+          "nome": "HARIFE NASCIMENTO VIEGAS",
           "partido": "—",
           "votos": 585,
           "num": "18500",
-          "sq": "30002533029",
-          "foto": "fotos/30002533029.jpg"
+          "sq": "30002533029"
         },
         {
-          "nome": "Marina Sá",
+          "nome": "ANDRELINA BARBOSA DA CUNHA",
           "partido": "—",
           "votos": 118,
           "num": "18111",
-          "sq": "30002533017",
-          "foto": "fotos/30002533017.jpg"
+          "sq": "30002533017"
         },
         {
-          "nome": "Joelson Alencar",
+          "nome": "JOELSON  COSTA DE ALENCAR",
           "partido": "—",
           "votos": 205,
           "num": "18123",
-          "sq": "30002533028",
-          "foto": "fotos/30002533028.jpg"
+          "sq": "30002533028"
         },
         {
-          "nome": "Helinho Castro",
+          "nome": "HÉLIO DE SOUZA CASTRO PINTO",
           "partido": "—",
           "votos": 3966,
           "num": "18130",
-          "sq": "30002533026",
-          "foto": "fotos/30002533026.jpg"
+          "sq": "30002533026"
         },
         {
-          "nome": "Juliana Carvalho",
+          "nome": "JULIANA QUEILA CARVALHO DOS SANTOS RAMOS",
           "partido": "—",
           "votos": 143,
           "num": "18143",
-          "sq": "30002533020",
-          "foto": "fotos/30002533020.jpg"
+          "sq": "30002533020"
         },
         {
-          "nome": "Professor Marco Antonio",
+          "nome": "MARCO ANTÔNIO PELAES COSTA",
           "partido": "—",
           "votos": 1046,
           "num": "18667",
-          "sq": "30002533024",
-          "foto": "fotos/30002533024.jpg"
+          "sq": "30002533024"
         }
       ]
     }
@@ -2347,5 +2069,5 @@
       "pct": 100
     }
   ],
-  "atualizadoEm": "2026-12-18T01:44:32.530914+00:00"
+  "atualizadoEm": "2026-12-18T07:22:11.695389+00:00"
 }
